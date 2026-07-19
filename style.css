@@ -1,0 +1,114 @@
+*{
+    margin-top: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(0, 0, 0);   
+    color: white;
+    padding: 30px 80px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+
+nav h1{
+    font-size: 70px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 35px;
+    margin-left: 3px;
+}
+#one{
+    background: transparent;
+    color: white;
+    border: solid ;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 30px;
+    margin-bottom: 25px;
+    cursor: pointer;
+    margin-left: 8%;
+    margin-top: 5px;
+    border: solid rgb(167, 14, 167);
+}
+h2{
+    font-size: 100px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+   
+}
+p{
+    font-size: 40px;
+    line-height: 1.8;
+    color: #f0f0f0;
+    margin-bottom: 35px;
+   
+}
+#two,
+#three{
+    padding: 15px 35px;
+    font-size: 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#two{
+    background: white;
+    color: rgb(155, 5, 155);
+    border: none;
+    margin-right: 15px;
+    
+}
+#three{
+    background: transparent;
+    color: white;
+    border: solid rgb(204, 6, 204);
+    cursor: pointer;
+}
+spline-viewer{
+    position: absolute;
+    top: 150px;
+    margin-bottom: 600px;
+    height: 750px;
+    background-color: transparent;
+    width: 900px;
+    margin-left: 45%;
+}
+#one:hover{
+    background-color: rgb(155, 11, 155);
+}
+#three:hover{
+    background-color: rgb(151, 11, 151);
+}
+.pink:hover{
+    background-color: rgb(201, 24, 201);
+}
+.com:hover{
+    color: rgb(161, 9, 161);
+}
+.feat:hover{
+    color: rgb(201, 25, 201);
+}
+.res:hover{
+    color: rgb(196, 19, 196);
+}
+.doc:hover{
+    color: rgb(179, 25, 179);
+}
+h1:hover{
+    color: rgb(192, 24, 192);
+}
+.pink{
+    border: solid rgb(197, 29, 197);
+    border-radius: 30px;
+    color: white;
+    padding: 15px;
+}
